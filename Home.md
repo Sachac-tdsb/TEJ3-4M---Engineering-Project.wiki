@@ -38,6 +38,7 @@ Unfortunately that wasn't the only problem
 -code did not run on the arduino kit (this has yet to be fixed)
 
 note this is unmodified copy form https://www.makeuseof.com/tag/arduino-traffic-light-controller/
+
 I did not save my version of the code.
 ````
 int red = 10;
