@@ -19,7 +19,7 @@ Sacha used the school computer to transfer the code to the arduino through the a
 
 Step 5: run the code 
 Our code wouldn't run so we messed around with it for a while 
-There was some unicode in the code on the website. Basically there were spaces in the code we had to remove.
+There was some unicode in the code on the website. Basically there were spaces in the code we had to remove and the inline comments.
 Unfortunately that wasn't the only problem  
 
 -one more problem 
