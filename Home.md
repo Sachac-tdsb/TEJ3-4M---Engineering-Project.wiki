@@ -4,7 +4,7 @@ Day 1 copy pasted from the google doc link at the doc
 Tristan And Sacha’s Arduino Traffic Light
 
 Step 1: unpack arduino and pull up tutorial
-Sacha grabbed our arduino because I am to short
+Sacha grabbed the arduino because tristan was to short
   
 Step 2: gather parts needed for traffic light
 Sacha and I gathered the parts from our box
