@@ -37,7 +37,7 @@ Unfortunately that wasn't the only problem
 -one more problem 
 -code did not run on the arduino kit (this has yet to be fixed)
 
-note this is unmodified copy form https://www.makeuseof.com/tag/arduino-traffic-light-controller/
+note this is unmodified an copy form https://www.makeuseof.com/tag/arduino-traffic-light-controller/
 
 I did not save my version of the code.
 ````
