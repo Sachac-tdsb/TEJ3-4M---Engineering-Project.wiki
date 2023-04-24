@@ -24,3 +24,4 @@ Unfortunately that wasn't the only problem
 
 -one more problem 
 -code did not run on the arduino kit (this has yet to be fixed)
+Images here https://docs.google.com/document/d/1TMrGwU9L8r-suZR6UZkFhrv2kZjJB2xTTJa5tuJL-WE/edit?usp=sharing
