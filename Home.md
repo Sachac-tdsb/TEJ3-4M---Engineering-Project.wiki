@@ -1,6 +1,6 @@
 Welcome to the TEJ3-4M---Engineering-Project wiki!
 
-Day 1 
+Day 1 copy pasted from the google doc link at the doc 
 Tristan And Sacha’s Arduino Traffic Light
 
 Step 1: unpack arduino and pull up tutorial
