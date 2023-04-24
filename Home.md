@@ -5,17 +5,29 @@ Tristan And Sacha’s Arduino Traffic Light
 
 Step 1: unpack arduino and pull up tutorial
 Sacha grabbed the arduino because tristan was to short
+
+![github image 1](https://user-images.githubusercontent.com/131679961/234017899-dfc8f9d6-b588-4d20-9e57-a5ca230f846a.JPG)
   
+
 Step 2: gather parts needed for traffic light
 Sacha and I gathered the parts from our box
 In total we needed: a breadboard, red yellow and green LED’s, connecting wires, one 10k ohm resistor, one push button switch, six 220 ohm resistors.
+
+![github image 2](https://user-images.githubusercontent.com/131679961/234018087-5846eaee-e938-4916-8f0c-6b8fb1bb8376.JPG)
  
+
 
 Step 3: put together traffic light with parts gathered
 Sacha and I took turns attaching parts to the arduino from the tutorial 
 
+![github image 3](https://user-images.githubusercontent.com/131679961/234018136-e790db2e-b0e5-4a46-873c-3a8e841e72f7.JPG)
+
+
 Step 4: use provided code program the arduino 
 Sacha used the school computer to transfer the code to the arduino through the arduino app
+
+![github image 4](https://user-images.githubusercontent.com/131679961/234018191-09e39532-0c19-4e88-9e4e-1b14bc9ba925.JPG)
+
 
 Step 5: run the code 
 Our code wouldn't run so we messed around with it for a while 
