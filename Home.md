@@ -23,4 +23,4 @@ There was some unicode in the code on the website. Basically there were spaces i
 Unfortunately that wasn't the only problem  
 
 -one more problem 
--code did not run 
+-code did not run on the arduino kit (this has yet to be fixed)
