@@ -80,3 +80,4 @@ void changeLights(){
 Progress we got it working 
 we completely redid the wiring
 (we had a incomplete circuit)  
+Code needs to be redone the yellow light dose not turn off on time so it overlaps with the red light. I know what i did wrong with the code but do not have access to it.
