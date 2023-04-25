@@ -76,3 +76,7 @@ void changeLights(){
     digitalWrite(red, LOW);
     digitalWrite(green, HIGH);
     delay(3000);}
+````
+Progress we got it working 
+we completely redid the wiring
+(we had a incomplete circuit)  
