@@ -77,7 +77,7 @@ void changeLights(){
     digitalWrite(green, HIGH);
     delay(3000);}
 ````
-Progress we got it working 
+Day 2 Progress we got it working 
 we completely redid the wiring
 (we had a incomplete circuit)  
 
@@ -85,7 +85,7 @@ We now have started to work on adding pedestrian crossing
 we added the push button and 10k ohm resistor and wired them.
 modified the code with the code provided on the website
 I changed to of the delay times to test things faster 
-we have run in to a new problem 
+we have run in to a new problem The button dose not work.
 ```` 
 int red = 10;
 int yellow = 9;
@@ -131,3 +131,6 @@ digitalWrite(red, LOW);
 digitalWrite(green, HIGH);
 delay(2000);}
 `````
+Day 3 progress it turns out the code was fine for some reason it just didn't want to work yesterday, when we went to test the bread board it just worked 
+we added a buzzer as per the assignment no new code was needed (buzzer just worked) 
+If i was to add code it would be an if statement 
