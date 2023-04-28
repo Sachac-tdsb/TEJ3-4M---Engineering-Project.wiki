@@ -132,5 +132,7 @@ digitalWrite(green, HIGH);
 delay(2000);}
 `````
 Day 3 progress it turns out the code was fine for some reason it just didn't want to work yesterday, when we went to test the bread board it just worked 
-we added a buzzer as per the assignment no new code was needed (buzzer just worked) 
-If i was to add code it would be an if statement 
+we added a buzzer as per the assignment, no new code was needed (buzzer just worked) 
+i was in the middle of writing code to add make the buzzer turn on, on a green light 
+but it was not needed 
+forgot to save it, it was an if statement that probably have wouldn't worked
