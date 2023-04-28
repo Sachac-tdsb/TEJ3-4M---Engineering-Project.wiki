@@ -88,7 +88,7 @@ modified the code with the code provided on the website
 ![image0](https://user-images.githubusercontent.com/131679961/235163894-0909d44a-15d3-4c79-b4c0-26ec4e43266b.jpeg)
 
 
-I changed to of the delay times to test things faster 
+I changed to of the delay times to test things faster,
 we have run in to a new problem The button dose not work.
 ```` 
 int red = 10;
