@@ -133,6 +133,11 @@ delay(2000);}
 `````
 Day 3 progress it turns out the code was fine for some reason it just didn't want to work yesterday, when we went to test the bread board it just worked 
 we added a buzzer as per the assignment, no new code was needed (buzzer just worked) 
+![buzzer2](https://user-images.githubusercontent.com/131679961/235161560-40f2f9c1-4ef5-4f31-9ad0-c4526c55a786.PNG)
+
+
 i was in the middle of writing code to add make the buzzer turn on, on a green light 
 but it was not needed 
 forgot to save it, it was an if statement that probably have wouldn't worked
+
+
