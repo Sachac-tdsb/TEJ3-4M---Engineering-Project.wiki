@@ -145,4 +145,69 @@ I was in the middle of writing code to add make the buzzer turn on, on a green l
 but it was not needed 
 forgot to save it, it was an if statement that probably have wouldn't worked
 
+Day 4 we had to redo some code to include control over the buzzer (we mostly just went over our code) not much progress was made.
 
+Day 5We finally got the buzzer working with code i then added a pules to the buzzer when the green light is on though we can not get it to loop.
+Image to be added 
+new code
+````
+int red = 10;
+int yellow = 9;
+int green = 8;
+int button = 12;
+int buzzer = 11;
+// switch is on pin 12
+void setup(){
+  pinMode(red, OUTPUT);
+  pinMode(yellow, OUTPUT);
+  pinMode(green, OUTPUT);
+  pinMode(button, INPUT);
+  pinMode(buzzer,OUTPUT);
+  digitalWrite(green,HIGH);
+}
+void loop() {
+if (digitalRead(button) == HIGH) {
+changeLights();
+delay(2000); 
+}
+}
+
+void changeLights(){
+// green off, yellow on for 2 seconds
+  digitalWrite(green, LOW);
+  digitalWrite(yellow, HIGH);
+  digitalWrite(buzzer, LOW);
+  delay(2000);
+
+// turn off yellow, then turn red on for 4 seconds
+  digitalWrite(yellow, LOW);
+  digitalWrite(red, HIGH);
+  delay(4000);
+
+//red and yellow on for 2 seconds (red is already on though)
+  digitalWrite(yellow, HIGH);
+  delay(2000);
+
+//   turn off red and yellow, then turn on green
+  digitalWrite(yellow, LOW);
+  digitalWrite(red, LOW);
+  digitalWrite(green, HIGH);
+  Buzzermind();
+  delay(2000);
+}
+void Buzzermind(){
+  digitalWrite(buzzer, HIGH);
+  delay(500);
+  digitalWrite(buzzer, LOW);
+  delay(500);
+  digitalWrite(buzzer, HIGH);
+  delay(500);
+  digitalWrite(buzzer, LOW);
+  delay(500);
+  digitalWrite(buzzer, HIGH);
+  delay(500);
+  digitalWrite(buzzer, LOW);
+  delay(500);
+  digitalWrite(buzzer, HIGH);
+ 
+}
