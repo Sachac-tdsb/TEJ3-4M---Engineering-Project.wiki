@@ -218,13 +218,6 @@ no code to support this yet we can only reduce the contrast.
 Day 7 
 retooled the code again got it to loop once but requires input, a few mistakes in the code that need ironing out(lights are out of order)
 ````
-int red = 10;
-int yellow = 9;
-int green = 8;
-int button = 12;
-int buzzer = 11;
-
-
 void setup(){
   pinMode(red, OUTPUT);
   pinMode(yellow, OUTPUT);
