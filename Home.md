@@ -213,5 +213,5 @@ void Buzzermind(){
 }
 `````
 Day 6
-retooled code didn't make much progress there, But added the 16x2 character LCD too the bred bored along with contrast control 
+retooled code didn't make much progress there, still can't get it to loop, But added the 16x2 character LCD too the bred bored along with contrast control 
 no code to support this yet we can only reduce the contrast. 
