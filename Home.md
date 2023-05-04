@@ -211,3 +211,7 @@ void Buzzermind(){
   digitalWrite(buzzer, HIGH);
  
 }
+`````
+Day 6
+retooled code didn't make much progress there, But added the 16x2 character LCD too the bred bored along with contrast control 
+no code to support this yet we can only reduce the contrast. 
