@@ -286,3 +286,5 @@ if (digitalRead(green) == HIGH) {
 }
 }
 ````
+Day 7 
+Fixed a mistake in the code removed "pinMode(loop,OUTPUT);" form startup it wasn't doing anything and was messing up other code  
