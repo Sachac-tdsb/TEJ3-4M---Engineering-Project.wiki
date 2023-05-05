@@ -288,3 +288,17 @@ if (digitalRead(green) == HIGH) {
 ````
 Day 7 
 Fixed a mistake in the code removed "pinMode(loop,OUTPUT);" form startup it wasn't doing anything and was messing up other code  
+ironed out some issues with the lights (fixed timings,ect)
+Started to code the lcd screen wasn't able to get it working 
+was attempting to get it to display the timing's of the lights 
+was test to try to get it to print (hello World)
+Exert form the code (not all of it)
+````
+  #include <LiquidCrystal.h>
+  LiquidCrystal lcd(12, 11, 5, 4, 3, 2);
+
+  lcd.begin(16, 2);
+  lcd.clear();
+  lcd.print(" Hello world!");
+  lcd.setCursor(0, 1);
+  lcd.print(" LCD Tutorial");
