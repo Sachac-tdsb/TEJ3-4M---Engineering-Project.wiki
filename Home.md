@@ -291,7 +291,8 @@ Fixed a mistake in the code removed "pinMode(loop,OUTPUT);" form startup it wasn
 ironed out some issues with the lights (fixed timings,ect)
 Started to code the lcd screen wasn't able to get it working 
 was attempting to get it to display the timing's of the lights 
-was test to try to get it to print (hello World)
+was test to try to get it to print (hello World).
+
 Exert form the code (not all of it)
 ````
   #include <LiquidCrystal.h>
