@@ -303,6 +303,7 @@ Exert form the code (not all of it)
   lcd.print(" Hello world!");
   lcd.setCursor(0, 1);
   lcd.print(" LCD Tutorial");
+````
 
 Day 8 
 started working on task 3 
