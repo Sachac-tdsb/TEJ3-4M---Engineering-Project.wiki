@@ -303,3 +303,87 @@ Exert form the code (not all of it)
   lcd.print(" Hello world!");
   lcd.setCursor(0, 1);
   lcd.print(" LCD Tutorial");
+
+Day 8 
+started working on task 3 
+final code.
+````
+int red = 10;
+int yellow = 9;
+int green = 8;
+int button = 12;
+int buzzer = 11;
+
+
+void setup(){
+  pinMode(red, OUTPUT);
+  pinMode(yellow, OUTPUT);
+  pinMode(green, OUTPUT);
+  pinMode(button, INPUT);
+  pinMode(buzzer,OUTPUT);
+  digitalWrite(green,HIGH);
+  
+}
+void loop() {
+if (digitalRead(button) == HIGH) {
+changeLights();
+delay(2000); 
+if (digitalRead(red) == HIGH)
+changeLights();
+}
+}
+
+void changeLights(){
+
+  digitalWrite(green, LOW);
+  digitalWrite(yellow, LOW);
+  digitalWrite(buzzer, LOW);
+  digitalWrite(red,HIGH);
+  delay(1000);
+
+
+  digitalWrite(yellow, HIGH);
+  digitalWrite(red, HIGH);
+  delay(2000);
+
+
+  digitalWrite(yellow, HIGH);
+  digitalWrite(red, LOW);
+  delay(1000);
+
+
+  digitalWrite(yellow, LOW);
+  digitalWrite(red, LOW);
+  digitalWrite(green, HIGH);
+  buzzerm();
+  delay(2000);
+  
+  digitalWrite(green, LOW);
+  digitalWrite(yellow, HIGH);
+  digitalWrite(buzzer, LOW);
+  delay(2000);
+   
+   digitalWrite(yellow, LOW);
+  digitalWrite(red, HIGH);
+  delay(1000);
+  
+}
+
+void buzzerm(){
+if (digitalRead(green) == HIGH) {
+
+  tone(buzzer,2000);
+  delay(500);
+  noTone(buzzer);
+  delay(500);
+  tone(buzzer,2000);
+  delay(900);
+  noTone(buzzer);
+  delay(500);
+  tone(buzzer,2000);
+  delay(500);
+  noTone(buzzer);
+  delay(500);
+  
+}
+}
