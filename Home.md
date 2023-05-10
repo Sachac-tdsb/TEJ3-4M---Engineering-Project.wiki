@@ -315,15 +315,13 @@ int green = 8;
 int button = 12;
 int buzzer = 11;
 
-
 void setup(){
   pinMode(red, OUTPUT);
   pinMode(yellow, OUTPUT);
   pinMode(green, OUTPUT);
   pinMode(button, INPUT);
   pinMode(buzzer,OUTPUT);
-  digitalWrite(green,HIGH);
-  
+  digitalWrite(green,HIGH); 
 }
 void loop() {
 if (digitalRead(button) == HIGH) {
@@ -342,16 +340,13 @@ void changeLights(){
   digitalWrite(red,HIGH);
   delay(1000);
 
-
   digitalWrite(yellow, HIGH);
   digitalWrite(red, HIGH);
   delay(2000);
 
-
   digitalWrite(yellow, HIGH);
   digitalWrite(red, LOW);
   delay(1000);
-
 
   digitalWrite(yellow, LOW);
   digitalWrite(red, LOW);
@@ -364,7 +359,7 @@ void changeLights(){
   digitalWrite(buzzer, LOW);
   delay(2000);
    
-   digitalWrite(yellow, LOW);
+  digitalWrite(yellow, LOW);
   digitalWrite(red, HIGH);
   delay(1000);
   
